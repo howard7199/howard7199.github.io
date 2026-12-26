@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://howard7199.github.io/screeners/sitemap.xml
